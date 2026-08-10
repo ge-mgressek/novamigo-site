@@ -1,0 +1,28 @@
+# Cloudflare Pages cache + security rules for novamigo.com
+# Ported from globe-eco-site 2026-08-10; CSP adapted for this page's
+# dependencies (Tailwind CDN, Google Fonts, Google Analytics gtag).
+# Syntax docs: https://developers.cloudflare.com/pages/configuration/headers/
+
+# HTML pages: short cache, revalidate often
+/*.html
+  Cache-Control: public, max-age=300, must-revalidate
+
+/
+  Cache-Control: public, max-age=300, must-revalidate
+
+# Images keep a long cache (binary content rarely changes in place;
+# when it does, change the filename).
+/images/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+# Security headers — applied site-wide.
+# CSP allows: self, Tailwind CDN (script), Google Fonts (css+woff),
+# Google Analytics (script from googletagmanager.com, events to
+# google-analytics.com endpoints), inline script (the gtag snippet)
+# and inline style (Tailwind CDN injects a style element).
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; media-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'

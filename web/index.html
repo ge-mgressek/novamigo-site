@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Novamigo - Your AI Partner in Cancer Care</title>
+    <title>Novamigo</title>
+    <meta name="description" content="Novamigo assembles a cancer patient's whole record from every institution that holds a piece of it and grades it against what standard of care expects, in time to change course.">
     <meta property="og:url" content="https://novamigo.com">
     <link rel="canonical" href="https://novamigo.com">
     <!-- Tailwind CSS CDN -->
@@ -21,6 +22,12 @@
             color: transparent;
             background-image: linear-gradient(to right, #2dd4bf, #38bdf8);
         }
+        /* Jewel lines: serif italic, alone on the line */
+        .jewel {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-style: italic;
+            color: #fbbf24;
+        }
     </style>
 
     <!-- Google tag (gtag.js) - ADDED FOR ANALYTICS -->
@@ -29,9 +36,6 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
-      // !!! IMPORTANT !!!
-      // Replace G-XXXXXXXXXX with your actual Google Analytics Measurement ID
       gtag('config', 'G-FYRP60TZLM');
     </script>
     <!-- End Google Analytics -->
@@ -44,10 +48,9 @@
             <div class="flex justify-between items-center h-16">
                 <!-- Logo -->
                 <a href="#" class="flex items-center space-x-2">
-                    <span class="text-3xl font-bold text-gradient">∞</span>
+                    <span class="text-3xl font-bold text-gradient">&#8734;</span>
                     <span class="text-2xl font-bold text-white">Novamigo</span>
                 </a>
-                <!-- Contact Button -->
                 <div class="inline-flex items-center justify-center px-4 py-2 text-base font-medium rounded-md text-gray-400 bg-slate-700">
                     Coming Soon
                 </div>
@@ -59,224 +62,146 @@
     <main>
 
         <!-- Hero Section -->
-        <section class="relative pt-32 pb-40 md:pt-40 md:pb-48">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white">
-                    CANCER HAS FINALLY MET ITS MATCH.
+        <section class="relative pt-28 pb-32 md:pt-36 md:pb-40">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">
+                    In cancer, options expire on the pace of the disease, and the pace lives in no single number.
                 </h1>
-                <p class="mt-6 text-xl sm:text-2xl max-w-3xl mx-auto font-medium text-gray-300">
-                    For generations, cancer's greatest superpower has been its complexity. It generates a "combinatorial explosion" that creates a mathematically impossible problem for doctors and patients—it's why the old system is failing.
+                <p class="mt-8 text-xl max-w-3xl mx-auto text-gray-300">
+                    Tumor size, lesion count, markers, toxicity, blood counts: each is charted; the motion between them never is. Novamigo draws it from the record every institution already keeps, in time to change course.
                 </p>
-                <p class="mt-6 text-xl sm:text-2xl max-w-3xl mx-auto font-medium text-gray-300">
-                    We built a new model that fights fire with fire. Our system uses cancer's own superpower to fuel the <span class="font-bold text-amber-400">Novamigo Generative Engine</span>, giving patients their own AI superpower for a better outcome.
+                <p class="mt-10 text-2xl jewel">
+                    Clinical judgment with a pen light versus without.
                 </p>
-                <p class="mt-8 max-w-2xl mx-auto text-lg text-gray-400">
-                    This is a new patient system, built by a family for all families, and available to everyone.
+                <p class="mt-10 text-lg max-w-3xl mx-auto text-gray-300">
+                    Novamigo connects the dots already sitting in the record into the picture the clinician's judgment is supposed to be working from.
                 </p>
-                <div class="mt-10">
-                    <div class="inline-flex items-center justify-center px-8 py-4 text-lg font-medium rounded-md text-gray-400 bg-slate-700">
-                        Coming Soon
+                <p class="mt-6 text-lg max-w-3xl mx-auto font-bold text-white">
+                    It adds nothing to the record. Everything it shows was already there, and no one could see it.
+                </p>
+            </div>
+        </section>
+
+        <!-- The Problem Section -->
+        <section class="bg-slate-950 py-20 md:py-24">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gradient">Cancer treatment is working. That is exactly the problem.</h2>
+                <p class="mt-8 text-lg text-gray-300 leading-relaxed">
+                    Seventy percent of Americans with cancer are alive at five years. 626,140 will die of it this year. <span class="font-bold text-white">The number tells you the population's odds. It has never told you which side of them you are on</span>, and nobody is measuring whether the side you started on is still the side you are on.
+                </p>
+            </div>
+        </section>
+
+        <!-- Why No One Can See It Section -->
+        <section class="py-20 md:py-24">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white text-center">Why no one can see it</h2>
+                <p class="mt-8 text-lg text-gray-300 leading-relaxed">
+                    At diagnosis, stage and tumor biology can tell you which group you are in, with real accuracy. <span class="font-bold text-white">Medicine does this well.</span> What no one tells you is the day you stop belonging to it. Every case is three systems moving at once, host, tumor and treatment, each changing the others. Trending one marker draws one line; a case is many lines at once, and the disease shows itself in the relations between them. In the time a visit allows, no one runs that arithmetic, and no one holds a record scattered across every institution that keeps a piece of it. The chart holds the dots. <span class="font-bold text-white">That is not a failure of diligence. It is a limit of being human.</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- What the Instrument Does Section -->
+        <section class="bg-slate-950 py-20 md:py-24">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white text-center">What the instrument does</h2>
+                <div class="mt-14 grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-slate-900 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-cyan-400">Holds</h3>
+                        <p class="mt-3 text-gray-300">The whole case, assembled from every institution holding a piece of it, kept current instead of frozen at diagnosis.</p>
+                    </div>
+                    <div class="bg-slate-900 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-cyan-400">Draws</h3>
+                        <p class="mt-3 text-gray-300">The lines between the dots: how fast, which direction, whether it is accelerating, read against this patient's own course. Then it lights the ones that matter now.</p>
+                    </div>
+                    <div class="bg-slate-900 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-cyan-400">Keeps</h3>
+                        <p class="mt-3 text-gray-300">What the treatment was expected to do, written down before the fact. Against a course on paper, the smallest departure shows itself the day it appears.</p>
+                    </div>
+                    <div class="bg-slate-900 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-cyan-400">Files</h3>
+                        <p class="mt-3 text-gray-300">Every departure from a written expectation is kept as a finding, and findings file into classes. The findings are this patient's; the classes are everyone's. <span class="font-bold text-white">Where to look, never what to do.</span></p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- The Problem (Complexity) Section -->
-        <section class="py-20 md:py-28">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center">
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gradient">Cancer's Superpower: The Combinatorial Explosion</h2>
-                </div>
-
-                <div class="mt-16 grid md:grid-cols-2 gap-12 items-center">
-                    <!-- Image -->
-                    <div>
-                        <!-- Use image_cbae1d.jpg here, assuming you've named it and placed it in 'images/' -->
-                        <img src="images/CombinatorialEx.png" alt="Diagram showing the complexity of cancer factors" class="rounded-lg shadow-2xl" onerror="this.src='https://placehold.co/600x450/1e293b/2dd4bf?text=Image:Cancer+Complexity'; this.onerror=null;">
-                    </div>
-                    <!-- Text Content -->
-                    <div class="space-y-8">
-                        <div>
-                            <h3 class="text-2xl font-bold text-white">1. Cancer-Specific Factors</h3>
-                            <p class="mt-2 text-lg text-gray-300">
-                                Genetic variations, tumor heterogeneity, and the tumor's microenvironment create a unique "one-size-fits-one" disease.
-                            </p>
-                        </div>
-                        <div>
-                            <h3 class="text-2xl font-bold text-white">2. Patient-Specific Factors</h3>
-                            <p class="mt-2 text-lg text-gray-300">
-                                Individual genetics, patient factors, and epigenetics add another layer of complexity, making the problem-space "too numerous to count."
-                            </p>
-                        </div>
-                        <div>
-                            <h3 class="text-2xl font-bold text-white">These Change Over Time</h3>
-                            <p class="mt-2 text-lg text-gray-300">
-                                This entire system is dynamic. Both the cancer and the patient are constantly changing throughout the course of treatment.
-                            </p>
-                        </div>
-                    </div>
-                </div>
+        <!-- What It Is Section -->
+        <section class="py-20 md:py-24">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white text-center">What it is, and what it is not</h2>
+                <p class="mt-8 text-lg text-gray-300 leading-relaxed">
+                    Novamigo writes down what the standard of care expects for one patient and grades the record against it. It is not a treatment, and it never makes a clinical decision. It works alongside the care a patient already gets, not instead of it: the patient opts in, the record assembles over TEFCA, the nationwide health information exchange, and nothing about the care team's workflow has to change.
+                </p>
+                <p class="mt-6 text-lg text-gray-300 leading-relaxed">
+                    It runs on every patient, from day one, because no one can say in advance which patient standard care is quietly failing. Most of the time the reading is corroboration: standard care is working, for you specifically, and here is the evidence. The rest of the time it is the earliest possible sign that it is not, while still-standard doors are still open.
+                </p>
+                <p class="mt-6 text-lg text-gray-300 leading-relaxed">
+                    Is it AI? There is AI in it, doing the work AI is honest at: reading and assembling a scattered record. The part that finds the turns is different. It is deterministic, written-down logic, the standard of care's own expectations made explicit, and every surfaced moment traces to its source page.
+                </p>
             </div>
         </section>
 
-        <!-- The Problem (Treatment Impossibility) Section -->
-        <section class="bg-slate-950 py-20 md:py-28">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center">
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gradient">...Multiplied by Infinite Treatments</h2>
-                    <p class="mt-4 max-w-3xl mx-auto text-lg text-gray-300">
-                        This combinatorial explosion in the *disease* is then multiplied by a second combinatorial explosion in *treatment* options.
-                    </p>
-                </div>
-                <div class="mt-16 grid md:grid-cols-2 gap-12 items-center">
-                    <!-- Image -->
-                    <div>
-                        <!-- Assuming the new image is saved here -->
-                        <img src="images/TreatmentWheel.png" alt="Diagram showing the complexity of cancer treatment options" class="rounded-lg shadow-2xl" onerror="this.src='https://placehold.co/600x400/1e293b/2dd4bf?text=Image:Treatment+Wheel'; this.onerror=null;">
-                    </div>
-                    <!-- Text Content -->
-                    <div class="space-y-8 p-8 bg-slate-900 rounded-lg">
-                        <div>
-                            <h3 class="text-2xl font-bold text-white">The "Mathematically Impossible" Problem</h3>
-                            <p class="mt-2 text-lg text-gray-300">
-                                (Patient/Disease States) x (Treatment Combinations) = **Infinity.**
-                            </p>
-                        </div>
-                        <div>
-                            <p class="mt-2 text-lg text-gray-300">
-                                No human, or team of humans, can solve this. The old system isn't failing because of a lack of effort; it's failing because it's **fragile**. It breaks under this impossible complexity.
-                            </p>
-                        </div>
-                        <div>
-                            <p class="text-xl font-bold text-cyan-400">
-                               Conclusion: Cancer treatment is mathematically impossible... for the old system.
-                            </p>
-                        </div>
-                    </div>
-                </div>
+        <!-- The Mechanism Section -->
+        <section class="bg-slate-950 py-20 md:py-24">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white text-center">The mechanism is not speculative</h2>
+                <p class="mt-8 text-lg text-gray-300 leading-relaxed">
+                    Basch et al. (<em>JAMA</em>, 2017; n=766, MSKCC) randomized chemotherapy patients to routine electronic symptom monitoring. Median overall survival: 31.2 vs 26.0 months, larger than many oncology drugs deliver. No new drug, no new biology. The only change was sampling one channel of patient state more often, and acting on the deviation.
+                </p>
             </div>
         </section>
 
-        <!-- The 'Novamigo Generative Engine' Section -->
-        <section class="py-20 md:py-28">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center">
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white">The "<span class="text-amber-400">Novamigo Generative Engine</span>": The Solution</h2>
-                    <p class="mt-4 text-xl text-gray-300">The old system breaks when it hits complexity. Our antifragile engine gets <span class="font-bold text-amber-400">smarter</span>.</p>
-                </div>
-
-                <div class="mt-16 text-center">
-                    <!-- Real image path updated -->
-                    <img src="images/NDN-Flywheel.png" alt="Diagram of the Novamigo Generative Engine" class="rounded-lg shadow-2xl mx-auto" onerror="this.src='https://placehold.co/800x400/1e293b/38bdf8?text=Image:Virtuous+Cycle'; this.onerror=null;">
-                </div>
-
-                <div class="max-w-4xl mx-auto mt-16 text-center">
-                    <p class="text-lg text-gray-300 leading-relaxed">
-                        The <span class="font-bold text-amber-400">Novamigo Generative Engine</span> is a continuously evolving information organism. It's an **antifragile** system that is *fueled* by complexity.
-                    </p>
-                    <p class="mt-4 text-lg text-gray-300 leading-relaxed">
-                        It combines your real-time telemetry (symptoms, labs, genomics) with the entire universe of treatments. The more complex the data, the more it learns—turning the "combinatorial explosion" into a "<span class="font-bold text-amber-400">combinatorial solution</span>".
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Our Mission Section -->
-        <section class="bg-slate-800 py-20 md:py-28">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center">
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gradient">Our Goal is to Cure Cancer.</h2>
-                    <p class="mt-4 max-w-3xl mx-auto text-lg text-gray-300">
-                         To get there, we have two urgent, parallel priorities that provide immediate, life-saving benefits to you.
-                    </p>
-                </div>
-
-                <div class="mt-16 grid md:grid-cols-2 gap-8">
-                    <!-- Priority 1: Save People -->
-                    <div class="bg-slate-900 p-8 rounded-lg shadow-xl">
-                        <h3 class="text-2xl font-bold text-white">Priority 1: Save As Many People As We Can</h3>
-                        <p class="mt-4 text-lg text-gray-300">
-                            Our "N-of-1" proof-of-concept is not a theory. For Patient 0, a Stage IV KRAS-mutated case, our system found a breakthrough path that was otherwise buried.
-                        </p>
-                        <p class="mt-4 text-lg text-gray-300">
-                             In the old system, this life-saving insight dies in a patient file. In ours, it's instantly shared—helping the **2.8 million** others with KRAS mutations each year.
-                        </p>
-                        <div class="mt-6">
-                            <!-- Real image path updated -->
-                            <img src="images/Patient0.png" alt="Graph showing Patient 0's breakthrough treatment results" class="rounded-lg shadow-2xl" onerror="this.src='https://placehold.co/400x300/1e293b/f59e0b?text=Image:Patient+0+Proof'; this.onerror=null;">
-                        </div>
-                    </div>
-
-                    <!-- Priority 2: Make the Journey Better -->
-                    <div class="bg-slate-900 p-8 rounded-lg shadow-xl">
-                        <h3 class="text-2xl font-bold text-white">Priority 2: Make the Journey Significantly Better</h3>
-                        <p class="mt-4 text-lg text-gray-300">
-                            Our superpower isn't complicated; it feels like a "Sunday morning talk with a trusted friend." Novamigo (your "New Friend") is an empathetic guide built by a family who needed one.
-                        </p>
-
-                        <h4 class="mt-6 text-lg font-bold text-cyan-400">Our Promise: Skin in the Game</h4>
-                        <ul class="mt-2 list-disc list-inside text-gray-300 space-y-1">
-                            <li>No conflicted interests.</li>
-                            <li>No regulatory capture.</li>
-                            <li>Equal, world-class advocacy for everyone. Rich, poor, old, young, black, or white.</li>
-                        </ul>
-
-                        <h4 class="mt-6 text-lg font-bold text-cyan-400">The "Force Multiplier" for Providers</h4>
-                        <p class="mt-2 text-gray-300">
-                            This also improves the journey for providers, ending "forensic reporting" and empowering strategic, high-level care.
-                        </p>
-                    </div>
-                </div>
+        <!-- The Close Section -->
+        <section class="py-20 md:py-24">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <p class="text-lg text-gray-300 leading-relaxed">
+                    <span class="font-bold text-white">You don't need a million objects to prove a lens.</span> A model asserts. An instrument measures. Interventions owe trials; instruments owe calibration, against an object whose truth you already know. <span class="text-gray-400">(An instrument that always finds something isn't an instrument. Ask what it found where nothing was there.)</span> <span class="font-bold text-white">Ask us to show you the case.</span>
+                </p>
+                <p class="mt-10 text-2xl jewel">
+                    The same judgment, given a better picture, is better judgment.
+                </p>
             </div>
         </section>
 
         <!-- About the Founder Section -->
-        <section class="bg-slate-800 py-20 md:py-28 border-t border-slate-700">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid md:grid-cols-2 gap-12 items-center">
-                    <div class="space-y-4">
-                        <h2 class="text-3xl sm:text-4xl font-extrabold text-gradient">From Complex Systems to Cancer</h2>
-                        <p class="text-lg text-gray-300 leading-relaxed">
-                            "Before this journey, my work focused on another of the world's great challenges: climate change. I founded a company to remove a gigaton of CO2 and developed a theoretical framework for 'Generative Systems'."
-                        </p>
-                        <p class="text-lg text-gray-300 leading-relaxed">
-                            "My expertise isn't in oncology; it's in architecting solutions for complex, **antifragile** systems. Then, on an otherwise normal Monday afternoon, the most complex system I'd ever face hit my own family. Novamigo is the result."
-                        </p>
-                        <p class="mt-6 text-lg text-gray-300">
-                            - Matthew Grecsek, Founder
-                        </p>
-                    </div>
-                    <!-- Founder Images -->
-                    <div class="text-center">
-                         <!-- Real image path updated -->
-                         <img src="images/globe-eco-web.png" alt="Screenshot of the Globe-Eco website for carbon capture" class="rounded-lg shadow-2xl" onerror="this.src='https://placehold.co/400x300/1e293b/f59e0b?text=Image:CO2+Project'; this.onerror=null;">
-                    </div>
+        <section class="bg-slate-800 py-20 md:py-24 border-t border-slate-700">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gradient text-center">From complex systems to cancer</h2>
+                <div class="mt-8 space-y-4 text-lg text-gray-300 leading-relaxed">
+                    <p>
+                        "Before this, my work was climate. I founded a company built to remove a gigaton of CO2, and the discipline was the same: complex systems, many signals moving at once, none telling the whole story alone."
+                    </p>
+                    <p>
+                        "Then cancer arrived in my own family. I spent the length of my wife's illness inside her record: hundreds of documents across six institutions, each holding a piece of a picture none of them held whole. Novamigo is the instrument I needed then. It assembles the whole case, and it grades what care expects against what the record shows, in time to change course."
+                    </p>
+                    <p class="text-white font-semibold">
+                        Matthew Grecsek, Founder
+                    </p>
                 </div>
             </div>
         </section>
 
     </main>
 
-    <!-- Footer / Waitlist -->
-    <footer id="waitlist" class="bg-slate-950 border-t border-slate-700/50 py-16">
+    <!-- Footer -->
+    <footer class="bg-slate-950 border-t border-slate-700/50 py-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 class="text-3xl font-extrabold text-white">Coming Soon</h2>
             <p class="mt-4 max-w-2xl mx-auto text-lg text-gray-300">
-                Get ready to join the collective intelligence that will end cancer.
+                Novamigo runs alongside care, on the record you already have.
             </p>
-
             <div class="mt-12 text-sm text-gray-500">
                 <p class="text-lg text-white font-semibold">Matthew Grecsek, Founder</p>
+                <p class="mt-1"><a href="mailto:matt@novadenovo.com" class="hover:text-gray-400">matt@novadenovo.com</a></p>
             </div>
             <div class="mt-12 text-sm text-gray-500">
-                <p>© 2025 NOVADENOVO. All rights reserved.</p>
-                <p class="mt-1"><a href="https://novamigo.com" target="_blank" rel="noopener noreferrer" class="hover:text-gray-400">https://novamigo.com</a></p>
+                <p>&copy; 2026 NOVADENOVO. All rights reserved.</p>
+                <p class="mt-1"><a href="https://novamigo.com" class="hover:text-gray-400">https://novamigo.com</a></p>
             </div>
         </div>
     </footer>
-
-
-
 
 </body>
 </html>
