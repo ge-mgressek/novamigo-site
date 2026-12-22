@@ -12,7 +12,7 @@ Repo structure follows the root README's plan: `web/` is the deployed site; `app
 
 ## Voice and copy
 
-This site is a public-facing output of the Novamigo project. Canonical sources live in the parent project (`~/Projects/Novamigo/`): `core/SPINE.md` (the value proposition), `core/VOICE.md` (prose rules), `core/CARRIES.md` (register: what may appear in print), `core/BRAND-ANCHORS.md` (why lines carry), `core/DESIGN.md` (visual identity, applies at the full rebuild). **No copy change ships without the five-step Public-Facing Output Gate in the parent project's CLAUDE.md.**
+This site is a public-facing output of the Novamigo project. Canonical sources live in the parent project (`~/Projects/Novamigo/`): `core/SPINE.md` (the value proposition), `core/VOICE.md` (prose rules), `core/CARRIES.md` (register: what may appear in print), `core/BRAND-ANCHORS.md` (why lines carry), `core/DESIGN.md` (visual identity, applies at the full rebuild). **No copy change ships without the Public-Facing Output Gate in the parent project's CLAUDE.md.**
 
 Non-negotiables for any visitor-facing text:
 
